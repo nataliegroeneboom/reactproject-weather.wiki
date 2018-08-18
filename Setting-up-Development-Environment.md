@@ -1,5 +1,4 @@
 
-
 Firstly you need to install open source server manager [node.js](https://nodejs.org/en/), package manager [npm](https://www.npmjs.com/) and dependency manager [yarn](https://yarnpkg.com/en/).  Yarn can be installed with npm with the command `npm install -g yarn`.
 
 ### Setting up Babel Locally
@@ -32,4 +31,4 @@ Create a file called **webpack.config.js**.  Add to the file and tell webpack wh
 
 Now you can run the command `yarn run build` and webpack will run the app.js file.  And you can change the index.html file to run the bundle.js scripts file `<script src="/bundle.js"></script>`
 
-In **package.json** file you can change `"build": "webpack --watch",` to tell webpack to watch the file and update the browser and when you run the command `yarn run build`, and if you visit the app in 8080 and change the file the browser will update automatically.  
+In **package.json** file you can change `"build": "webpack --watch",` to tell webpack to watch the file and update the browser and when you run the command `yarn run build`, and if you visit the app in 8080 and change the file the browser will update automatically. If you want to break your files into additional javascript/react files you can do that.  My input file is app.js and you can import other by adding at the top of **app.js** `import WeatherState from './components/WeatherState';` (file residing in components folder).  In doing so when you run `yarn run build`, webpack loads app.js and WeatherState.js.  
