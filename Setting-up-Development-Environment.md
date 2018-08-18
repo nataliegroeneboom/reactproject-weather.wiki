@@ -20,9 +20,7 @@ Webpack is a module bundler, managing the dependencies of different javascript f
 
 `"build": "webpack"}`
 
-Create a file called **webpack.config.js**,  
-
-Add to the file, tell webpack where the root js file resides using entry.  With output we need to tell Webpacke where the output will go and what name to give it.  With the path, it needs to be an absolute path so we use `__dirname` and join it with the node.js module path.  In order for us to have access the path method we need to state it at the top of the webpack.config file.  
+Create a file called **webpack.config.js**.  Add to the file and tell webpack where the root js file resides using entry.  With output we need to tell Webpacke where the output will go and what name to give it.  With the path, it needs to be an absolute path so we use `__dirname` and join it with the node.js module path.  In order for us to have access the path method we need to state it at the top of the **webpack.config** file.  
 
 `const path = require('path')` 
 
@@ -32,4 +30,6 @@ Add to the file, tell webpack where the root js file resides using entry.  With 
 `output: {path: path.join(__dirname, 'public'), filename: 'bundle.js' }`
 `}`
 
-Now you can run the command `yarn run build` and webpack will run the app.js file.  
+Now you can run the command `yarn run build` and webpack will run the app.js file.  And you can change the index.html file to run the bundle.js scripts file `<script src="/bundle.js"></script>`
+
+In **package.json** file you can change `"build": "webpack --watch",` to tell webpack to watch the file and update the browser and when you run the command `yarn run build`, and if you visit the app in 8080 and change the file the browser will update automatically.  
