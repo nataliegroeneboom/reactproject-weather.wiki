@@ -1,4 +1,4 @@
-## Setting up your Development Environment
+
 
 Firstly you need to install open source server manager [node.js](https://nodejs.org/en/), package manager [npm](https://www.npmjs.com/) and dependency manager [yarn](https://yarnpkg.com/en/).  Yarn can be installed with npm with the command `npm install -g yarn`.
 
