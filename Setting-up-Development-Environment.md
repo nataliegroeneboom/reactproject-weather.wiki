@@ -1,7 +1,7 @@
 
 Firstly you need to install open source server manager [node.js](https://nodejs.org/en/), package manager [npm](https://www.npmjs.com/) and dependency manager [yarn](https://yarnpkg.com/en/).  Yarn can be installed with npm with the command `npm install -g yarn`.
 
-### Setting up Babel Locally
+### Setting up Babel Globally
 Babel is a JavaScript compiler converting ECMAScript 2015+ to an older version of javascript for older browsers or environments.  Babel can also convert JSX to React Create.element calls making code much cleaner.  
 `yarn global add babel-cli` this allows access to the command line interface so to use babel complier
 
