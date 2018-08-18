@@ -10,4 +10,26 @@ Babel is a JavaScript compiler converting ECMAScript 2015+ to an older version o
 After creating a project folder cd into it and add the following dependencies:-
 `yarn init` Sets up yarn as the projects dependency manager.  Allowing us to specify local dependencies.
 `yarn add babel-preset-react` for jsx conversion
-`yarn add babel-preset-env` for ES 2015-2017 js
+`yarn add babel-preset-env` for ES 2015-2017 js.  Note this creates node modules folder holding all the dependencies you installed for the project.  If you were to delete the node_module folder, you can run the command `yarn install`, this will install the dependencies package.json file.  
+
+### Installing Webpack 
+Webpack is a module bundler, managing the dependencies of different javascript files and compiling many js files into one js file: bundle.js. And Webpack can run babel for us. 
+`yarn add webpack` to add webpack.  In package.json file add :
+
+`scripts: {`
+
+`"build": "webpack"}`
+
+Create a file called **webpack.config.js**,  
+
+Add to the file, tell webpack where the root js file resides using entry.  With output we need to tell Webpacke where the output will go and what name to give it.  With the path, it needs to be an absolute path so we use `__dirname` and join it with the node.js module path.  In order for us to have access the path method we need to state it at the top of the webpack.config file.  
+
+`const path = require('path')` 
+
+`module.exports = { `
+`entry: '/.src/app.js',`
+
+`output: {path: path.join(__dirname, 'public'), filename: 'bundle.js' }`
+`}`
+
+Now you can run the command `yarn run build` and webpack will run the app.js file.  
