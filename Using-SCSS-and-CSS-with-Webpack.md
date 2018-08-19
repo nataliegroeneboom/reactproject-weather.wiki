@@ -11,4 +11,10 @@ In webpack.config add additional rule:
           ]
       },`
 
-use keyword in webpack allows us to pass more than one loader in an array.  Now you need to import it to the app.js `import './styles/styles.css'`
+use keyword in webpack allows us to pass more than one loader in an array.  Now you need to import it to the app.js `import './styles/styles.css'`.  Note that the styles file resides in the src/styles folder.  
+
+### Webpack with SCSS
+`yarn add sass-loader` allows Webpack to load SCSS.  
+`yarn add node-sass` converts sass to css
+
+In webpack.config as you can see the sass-loader is already added to the rules, and accounted in the test.  Just convert the file styles.css to styles.scss to use SCSS.  
