@@ -79,3 +79,7 @@ As seen in the above webpack.config file add `const ExtractTextPlugin = require(
     ],` to the bottom of the file.
 
 Add `<link rel="stylesheet" type="text/css" href="/styles.css" />` to the head of index.html.
+### Adding SourceMaps to Production
+`devtool: isProduction ? 'source-map' : 'inline-source-map',`  inline-source-map is good for production and will provide information on the partial files the style is coming from and add  `options: {
+                sourceMap: true
+              }` to the loaders.
