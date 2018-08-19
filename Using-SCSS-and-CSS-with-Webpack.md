@@ -18,3 +18,5 @@ use keyword in webpack allows us to pass more than one loader in an array.  Now 
 `yarn add node-sass` converts sass to css
 
 In webpack.config as you can see the sass-loader is already added to the rules, and accounted in the test.  Just convert the file styles.css to styles.scss to use SCSS.  
+### Add CSS Reset
+First install normalise.css `yarn add normalize.css` and above the styles file import in app.js add `import 'normalize.css/normalize.css'`. 
