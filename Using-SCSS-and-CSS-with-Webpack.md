@@ -7,7 +7,7 @@ In webpack.config add additional rule:
         test: /\.s?css$/,
           use: [
               loader: 'css-loader',
-              loader: 'sass-loader'
+              loader: 'style-loader',
           ]
       },`
 
@@ -17,6 +17,6 @@ use keyword in webpack allows us to pass more than one loader in an array.  Now 
 `yarn add sass-loader` allows Webpack to load SCSS.  
 `yarn add node-sass` converts sass to css
 
-In webpack.config as you can see the sass-loader is already added to the rules, and accounted in the test.  Just convert the file styles.css to styles.scss to use SCSS.  
+In webpack.config add `loader : 'sass-loader'` to the rules, the scss files are already accounted in the test.  Just convert the file styles.css to styles.scss to use SCSS.  
 ### Add CSS Reset
 First install normalise.css `yarn add normalize.css` and above the styles file import in app.js add `import 'normalize.css/normalize.css'`. 
