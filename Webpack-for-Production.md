@@ -70,3 +70,12 @@ To further make adjustments to the webpack configuration in production, in the p
     }
   };
 };`
+
+### Breaking out CSS from the bundle.js file
+`yarn add extract-text-webpack-plugin`
+
+As seen in the above webpack.config file add `const ExtractTextPlugin = require('extract-text-webpack-plugin');` at the top of the file and make a new instance of it in `const CSSExtract = new ExtractTextPlugin('styles.css');` in the function with an argument of the styles file, styles.css.  Use the CSSExtract in the loading of css as shown above.  We no longer need to use style-loader as we are separating it from bundle.js.  Add   `plugins: [
+      CSSExtract
+    ],` to the bottom of the file.
+
+Add `<link rel="stylesheet" type="text/css" href="/styles.css" />` to the head of index.html.
