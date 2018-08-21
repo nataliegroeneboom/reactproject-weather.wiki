@@ -3,7 +3,8 @@
 
 ## Webpack
 * [Development Environment](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Setting-up-Development-Environment)
-[Babel](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Babel-for-Webpack)
-[npm dependencies](https://github.com/nataliegroeneboom/reactproject-weather/wiki/npm-Modules)
+*[Babel](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Babel-for-Webpack)
+*[npm dependencies](https://github.com/nataliegroeneboom/reactproject-weather/wiki/npm-Modules)
+*[importing and exporting](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Importing-and-Exporting-Files-in-React)
 
 
