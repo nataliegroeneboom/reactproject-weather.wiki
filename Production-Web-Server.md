@@ -1,4 +1,4 @@
-Create a folder in the root called **server** and within create a file **server.js**.
+Create a folder in the root called **server** and within create a node file called **server.js**.
 
 Add express `yarn add express` and in server.js import express `const express = require('express');`
 
@@ -12,7 +12,7 @@ const app = express();
 
 const publicPath = path.join(__dirname, '..', 'public');
 
-const port = process.env.PORT || 3000;
+
 
 app.use(express.static(publicPath));
 
@@ -22,7 +22,9 @@ app.get('*', (req, res) => {
 
 });
 
-app.listen(port, () => {
+app.listen(3000, () => {
 
   console.log('Server is up!');
 });
+
+If you start up the production build with `yarn run build:prod` so that all of the production assets are in place, you can run `node server/server.js`
