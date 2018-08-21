@@ -27,4 +27,4 @@ app.listen(3000, () => {
   console.log('Server is up!');
 });
 
-If you start up the production build with `yarn run build:prod` so that all of the production assets are in place, you can run `node server/server.js`
+You start up the production build with `yarn run build:prod` so that all of the production assets are in place, you can run `node server/server.js`, and visit localhost3000 and you should see your site.
