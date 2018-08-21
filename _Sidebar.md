@@ -19,4 +19,4 @@
 * [Production Web Server](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Production-Web-Server)
 
 ## Heroku
-* [Deploying your App]
+* [Deploying your App](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Deploying-your-app-with-Heroku);
