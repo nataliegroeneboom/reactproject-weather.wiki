@@ -13,4 +13,5 @@
 * [Webpack for Production](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Webpack-for-Production)
 
 ## GitHub
-* []
+* [SSH key](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Setting-up-SSH-keys-on-Github)
+
