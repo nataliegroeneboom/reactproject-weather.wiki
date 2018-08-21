@@ -20,3 +20,6 @@
 
 ## Heroku
 * [Deploying your App](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Deploying-your-app-with-Heroku)
+
+## My Live Site
+* [React Weather App](https://react-practice-weatherapp.herokuapp.com/)
