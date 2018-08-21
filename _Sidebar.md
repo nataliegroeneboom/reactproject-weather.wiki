@@ -8,5 +8,5 @@
 * [importing and exporting](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Importing-and-Exporting-Files-in-React)
 * [Babel Preset](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Babel-Preset---transform)
 * [SourceMaps](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Sourcemap-in-Webpack)
-
+* [Loading Style Sheets](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Using-SCSS-and-CSS-with-Webpack)
 
