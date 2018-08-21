@@ -10,4 +10,4 @@
 * [SourceMaps](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Sourcemap-in-Webpack)
 * [Loading Style Sheets](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Using-SCSS-and-CSS-with-Webpack)
 * [Webpack Dev Server](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Webpack-Dev-Server)
-
+* [Webpack for Production](https://github.com/nataliegroeneboom/reactproject-weather/wiki/Webpack-for-Production)
